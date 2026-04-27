@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AppointEase — Client Appointment Booking System
 
 A full-stack client appointment management system built with **React** (frontend) and **Python Flask** (backend).
@@ -94,3 +95,6 @@ python test_app.py
 | Backend  | Python 3, Flask    |
 | API      | REST / JSON        |
 | Storage  | In-memory (demo)   |
+=======
+# ClientAppointmentBookingSystem
+>>>>>>> aa134a8bf141a619fb39be77d16e749a922dc1ef
